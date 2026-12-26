@@ -1,0 +1,13 @@
+[project]
+name = "leakage-audit"
+version = "0.1.0"
+description = "Find the features and split mistakes that inflate a model's score"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10"]
+
+[project.scripts]
+leakage-audit = "leakage_audit.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
