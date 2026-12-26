@@ -1,0 +1,53 @@
+{
+  "declared_post_outcome": {
+    "detector": "declared_post_outcome",
+    "in_sample_auc_with_all": 0.9073,
+    "per_feature": {
+      "duration": {
+        "univariate_auc": 0.8076,
+        "in_sample_auc_without_it": 0.7673,
+        "in_sample_auc_cost": 0.14
+      }
+    },
+    "note": "in-sample deltas; the honest out-of-sample cost is measured separately"
+  },
+  "dataset": "UCI Bank Marketing (bank-full.csv), dataset 222",
+  "n_rows": 45211,
+  "n_features": 16,
+  "positive_rate": 0.117,
+  "split": "chronological 80/20 by row order (rows are ordered by contact date)",
+  "flagged_features": [],
+  "univariate": {
+    "threshold": 0.5204,
+    "ceiling": 0.85,
+    "top_scores": {
+      "duration": 0.8076,
+      "month": 0.6543,
+      "poutcome": 0.6136,
+      "contact": 0.6093,
+      "housing": 0.6076,
+      "job": 0.6045
+    }
+  },
+  "temporal": {
+    "detector": "temporal",
+    "train_last": "2107-05-14",
+    "test_first": "2107-05-15",
+    "test_last": "2132-02-15",
+    "n_test_before_train_end": 0,
+    "frac_test_before_train_end": 0.0,
+    "overlap_days": 0
+  },
+  "shift_max_ks": 0.3864,
+  "auc_chronological_all_features": 0.6821,
+  "auc_chronological_without_flagged": 0.6821,
+  "auc_chronological_without_duration_only": 0.5711,
+  "auc_random_all_features": 0.9057,
+  "auc_random_without_duration_only": 0.7758,
+  "duration_univariate_auc_on_test": 0.7726,
+  "n_model_columns": 36,
+  "report_markdown": "| check | result |\n|---|---|\n| exact duplicate rows | 0 of 45211 (0 test rows repeat a train row) |\n| near-duplicate test rows | 3179 (35.15%) within 0.1 SD |\n| test rows older than train | 0 (0.00%) |\n| single-feature signal (null threshold 0.5204, ceiling 0.85) | duration 0.8076, month 0.6543, poutcome 0.6136 |\n| model AUC with all features | 0.9073 |\n| model AUC without flagged features | 0.9073 |",
+  "cost_of_leak_chronological": 0.1109,
+  "cost_of_leak_random": 0.1299,
+  "cost_of_random_split": 0.2236
+}
