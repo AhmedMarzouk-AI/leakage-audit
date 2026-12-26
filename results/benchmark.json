@@ -1,0 +1,937 @@
+{
+  "n_seeds_leaky": 20,
+  "n_seeds_clean": 20,
+  "n_permutations": 200,
+  "feature_precision": 1.0,
+  "feature_recall": 0.9667,
+  "true_positives": 58,
+  "false_positives": 0,
+  "missed": 2,
+  "per_injected_feature": {
+    "entity_outcome_rate": {
+      "found_in_runs": 18,
+      "of_runs": 20
+    },
+    "post_outcome": {
+      "found_in_runs": 20,
+      "of_runs": 20
+    },
+    "record_id": {
+      "found_in_runs": 20,
+      "of_runs": 20
+    }
+  },
+  "duplicate_count_exact": 20,
+  "group_overlap_reported_mean": 0.2,
+  "temporal_reported_mean": 0.05,
+  "auc_with_all_mean": 0.9869,
+  "auc_without_flagged_mean": 0.717,
+  "clean_runs_with_any_flag": 0,
+  "clean_false_flags_total": 0,
+  "clean_structural_false_alarms": 0,
+  "runtime_seconds": 35.3,
+  "leaky_runs": [
+    {
+      "seed": 0,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.9112,
+        "post_outcome": 0.3801,
+        "honest_6": 0.3673,
+        "honest_0": 0.3643,
+        "honest_3": 0.3611,
+        "honest_5": 0.358,
+        "honest_7": 0.3573,
+        "honest_2": 0.3532,
+        "honest_1": 0.3515,
+        "honest_4": 0.337
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.985,
+      "auc_without_flagged": 0.7032
+    },
+    {
+      "seed": 1,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [
+        "entity_outcome_rate"
+      ],
+      "group_r2": {
+        "entity_outcome_rate": 0.8979,
+        "honest_0": 0.3762,
+        "post_outcome": 0.372,
+        "honest_4": 0.3698,
+        "honest_6": 0.3619,
+        "honest_3": 0.3569,
+        "honest_1": 0.3557,
+        "honest_2": 0.3557,
+        "honest_5": 0.3499,
+        "honest_7": 0.3493
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.9856,
+      "auc_without_flagged": 0.8283
+    },
+    {
+      "seed": 2,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.9228,
+        "post_outcome": 0.3871,
+        "honest_7": 0.3743,
+        "honest_0": 0.3735,
+        "honest_3": 0.3685,
+        "honest_4": 0.3627,
+        "honest_1": 0.3574,
+        "honest_2": 0.3511,
+        "honest_5": 0.3499,
+        "honest_6": 0.3474
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.9873,
+      "auc_without_flagged": 0.6993
+    },
+    {
+      "seed": 3,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.9127,
+        "honest_0": 0.3746,
+        "post_outcome": 0.3745,
+        "honest_2": 0.3688,
+        "honest_5": 0.3656,
+        "honest_3": 0.3617,
+        "honest_1": 0.3584,
+        "honest_4": 0.3582,
+        "honest_6": 0.3454,
+        "honest_7": 0.3429
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.987,
+      "auc_without_flagged": 0.6908
+    },
+    {
+      "seed": 4,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.9132,
+        "honest_4": 0.3761,
+        "post_outcome": 0.3679,
+        "honest_5": 0.3631,
+        "honest_3": 0.3583,
+        "honest_7": 0.3548,
+        "honest_0": 0.3526,
+        "honest_2": 0.3525,
+        "honest_1": 0.3504,
+        "honest_6": 0.348
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.9862,
+      "auc_without_flagged": 0.7084
+    },
+    {
+      "seed": 5,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [
+        "entity_outcome_rate"
+      ],
+      "group_r2": {
+        "entity_outcome_rate": 0.8972,
+        "post_outcome": 0.3855,
+        "honest_4": 0.381,
+        "honest_2": 0.375,
+        "honest_5": 0.3727,
+        "honest_0": 0.3583,
+        "honest_7": 0.3571,
+        "honest_3": 0.3517,
+        "honest_6": 0.3493,
+        "honest_1": 0.338
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.9865,
+      "auc_without_flagged": 0.8295
+    },
+    {
+      "seed": 6,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.9202,
+        "honest_6": 0.3715,
+        "post_outcome": 0.369,
+        "honest_7": 0.3634,
+        "honest_0": 0.3584,
+        "honest_1": 0.3567,
+        "honest_3": 0.3546,
+        "honest_2": 0.352,
+        "honest_5": 0.3502,
+        "honest_4": 0.3403
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.985,
+      "auc_without_flagged": 0.6993
+    },
+    {
+      "seed": 7,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.9043,
+        "honest_0": 0.3814,
+        "honest_2": 0.3743,
+        "honest_5": 0.3723,
+        "honest_3": 0.372,
+        "post_outcome": 0.369,
+        "honest_4": 0.3652,
+        "honest_7": 0.3577,
+        "honest_6": 0.3499,
+        "honest_1": 0.3401
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.9871,
+      "auc_without_flagged": 0.7026
+    },
+    {
+      "seed": 8,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.9165,
+        "honest_7": 0.3849,
+        "honest_6": 0.3789,
+        "post_outcome": 0.3689,
+        "honest_4": 0.3665,
+        "honest_0": 0.3604,
+        "honest_2": 0.3554,
+        "honest_3": 0.3554,
+        "honest_5": 0.3527,
+        "honest_1": 0.3482
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.9875,
+      "auc_without_flagged": 0.7068
+    },
+    {
+      "seed": 9,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.9093,
+        "honest_1": 0.3816,
+        "post_outcome": 0.3727,
+        "honest_5": 0.3645,
+        "honest_6": 0.3644,
+        "honest_7": 0.3516,
+        "honest_3": 0.3486,
+        "honest_4": 0.3484,
+        "honest_0": 0.3469,
+        "honest_2": 0.3444
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.9879,
+      "auc_without_flagged": 0.7074
+    },
+    {
+      "seed": 10,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.9051,
+        "post_outcome": 0.3783,
+        "honest_4": 0.3765,
+        "honest_3": 0.3659,
+        "honest_7": 0.3644,
+        "honest_5": 0.3596,
+        "honest_2": 0.3549,
+        "honest_0": 0.3491,
+        "honest_6": 0.3474,
+        "honest_1": 0.3447
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.9888,
+      "auc_without_flagged": 0.714
+    },
+    {
+      "seed": 11,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.9147,
+        "post_outcome": 0.3857,
+        "honest_4": 0.3685,
+        "honest_5": 0.3678,
+        "honest_0": 0.3633,
+        "honest_6": 0.3565,
+        "honest_2": 0.355,
+        "honest_7": 0.3523,
+        "honest_3": 0.3482,
+        "honest_1": 0.3469
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.986,
+      "auc_without_flagged": 0.694
+    },
+    {
+      "seed": 12,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.9001,
+        "honest_3": 0.3714,
+        "honest_6": 0.3682,
+        "honest_1": 0.3654,
+        "honest_5": 0.364,
+        "post_outcome": 0.3578,
+        "honest_4": 0.3568,
+        "honest_0": 0.351,
+        "honest_7": 0.3454,
+        "honest_2": 0.3446
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.9879,
+      "auc_without_flagged": 0.702
+    },
+    {
+      "seed": 13,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.9119,
+        "post_outcome": 0.3872,
+        "honest_4": 0.3646,
+        "honest_6": 0.3615,
+        "honest_1": 0.3614,
+        "honest_2": 0.3578,
+        "honest_0": 0.3539,
+        "honest_7": 0.3521,
+        "honest_3": 0.3449,
+        "honest_5": 0.3192
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.9867,
+      "auc_without_flagged": 0.7071
+    },
+    {
+      "seed": 14,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.9065,
+        "post_outcome": 0.3767,
+        "honest_1": 0.3736,
+        "honest_0": 0.37,
+        "honest_4": 0.3673,
+        "honest_5": 0.3667,
+        "honest_2": 0.362,
+        "honest_7": 0.361,
+        "honest_6": 0.3562,
+        "honest_3": 0.3521
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.9856,
+      "auc_without_flagged": 0.6974
+    },
+    {
+      "seed": 15,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.9133,
+        "post_outcome": 0.3956,
+        "honest_6": 0.3899,
+        "honest_3": 0.373,
+        "honest_2": 0.3662,
+        "honest_1": 0.3626,
+        "honest_5": 0.3598,
+        "honest_7": 0.3558,
+        "honest_0": 0.3516,
+        "honest_4": 0.3462
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.9867,
+      "auc_without_flagged": 0.7077
+    },
+    {
+      "seed": 16,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.9119,
+        "post_outcome": 0.3771,
+        "honest_0": 0.3764,
+        "honest_6": 0.3654,
+        "honest_3": 0.3651,
+        "honest_4": 0.3613,
+        "honest_7": 0.3565,
+        "honest_5": 0.3542,
+        "honest_2": 0.3496,
+        "honest_1": 0.3489
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.9869,
+      "auc_without_flagged": 0.7102
+    },
+    {
+      "seed": 17,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.902,
+        "post_outcome": 0.3726,
+        "honest_6": 0.372,
+        "honest_7": 0.3632,
+        "honest_2": 0.3623,
+        "honest_0": 0.3606,
+        "honest_3": 0.3567,
+        "honest_5": 0.3535,
+        "honest_4": 0.3532,
+        "honest_1": 0.3482
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.9864,
+      "auc_without_flagged": 0.7161
+    },
+    {
+      "seed": 18,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.9136,
+        "post_outcome": 0.3806,
+        "honest_5": 0.3734,
+        "honest_4": 0.3657,
+        "honest_7": 0.3637,
+        "honest_0": 0.3629,
+        "honest_1": 0.3604,
+        "honest_2": 0.3577,
+        "honest_3": 0.3421,
+        "honest_6": 0.332
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.9884,
+      "auc_without_flagged": 0.6943
+    },
+    {
+      "seed": 19,
+      "injected": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "flagged": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "true_positives": [
+        "entity_outcome_rate",
+        "post_outcome",
+        "record_id"
+      ],
+      "false_positives": [],
+      "missed": [],
+      "group_r2": {
+        "entity_outcome_rate": 0.9092,
+        "honest_0": 0.3733,
+        "honest_3": 0.3727,
+        "post_outcome": 0.3693,
+        "honest_5": 0.3603,
+        "honest_6": 0.3581,
+        "honest_2": 0.3554,
+        "honest_4": 0.3523,
+        "honest_7": 0.3445,
+        "honest_1": 0.3273
+      },
+      "duplicates_reported": 16,
+      "duplicates_injected": 16,
+      "shared_group_frac_reported": 0.2,
+      "temporal_frac_reported": 0.05,
+      "auc_with_all": 0.9891,
+      "auc_without_flagged": 0.7223
+    }
+  ],
+  "clean_runs": [
+    {
+      "seed": 1000,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1001,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1002,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1003,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1004,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1005,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1006,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1007,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1008,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1009,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1010,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1011,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1012,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1013,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1014,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1015,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1016,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1017,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1018,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    },
+    {
+      "seed": 1019,
+      "flagged_features": [],
+      "duplicates_reported": 0,
+      "shared_group_frac_reported": 0.0,
+      "temporal_frac_reported": 0.0
+    }
+  ]
+}
